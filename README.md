@@ -1,0 +1,1 @@
+# Buyurtmalar-sxemasi-uchun-kalitlar-va-ON-DELETE-amallarini-tanlash
